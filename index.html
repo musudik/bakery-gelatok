@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GELATOK EISCAFE - Ihr Eiscafé im Herzen von Blumenau, München. Handgemachtes Eis, frische Säfte und Smoothies in der Terofalstraße.">
+  <meta name="keywords" content="Eiscafe, Gelato, München, Blumenau, Eis, Smoothies, Säfte, Eisdiele">
+  <meta name="author" content="GELATOK EISCAFE">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="GELATOK EISCAFE - Handcrafted Happiness in Every Scoop">
+  <meta property="og:description" content="Premium Gelato & Sorbets in München-Blumenau. Besuchen Sie uns in der Terofalstraße!">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  
+  <title>GELATOK EISCAFE | Eisdiele im Herzen von Blumenau, München</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-ice-cream"></i>
+        </div>
+        <span class="logo-text">GELAT<span>OK</span></span>
+      </a>
+      
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="active" data-i18n="nav.home">Startseite</a></li>
+          <li><a href="#flavors" data-i18n="nav.flavors">Eissorten</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Eisbecher</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Galerie</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+        
+        <div class="lang-toggle">
+          <button class="active" data-lang="de">DE</button>
+          <button data-lang="en">EN</button>
+        </div>
+      </div>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" data-i18n="nav.home">Startseite</a>
+    <a href="#flavors" data-i18n="nav.flavors">Eissorten</a>
+    <a href="#menu" data-i18n="nav.menu">Eisbecher</a>
+    <a href="#gallery" data-i18n="nav.gallery">Galerie</a>
+    <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+    <div class="lang-toggle" style="margin-top: 1rem;">
+      <button class="active" data-lang="de">DE</button>
+      <button data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-slideshow" id="heroSlideshow">
+      <div class="hero-slide active" style="background-image: url('images/1.png')"></div>
+      <div class="hero-slide" style="background-image: url('images/2.png')"></div>
+      <div class="hero-slide" style="background-image: url('images/3.png')"></div>
+      <div class="hero-slide" style="background-image: url('images/4.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('images/5.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('images/6.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <p class="tagline" data-i18n="hero.tagline">Willkommen bei GELATOK</p>
+      <h1 data-i18n="hero.title">Handgemachtes Glück in jeder Kugel</h1>
+      <p data-i18n="hero.subtitle">Entdecken Sie unsere cremigen Gelato-Kreationen, frischen Fruchtsorbets und erfrischenden Smoothies im Herzen von München-Blumenau.</p>
+      <a href="#flavors" class="hero-cta">
+        <span data-i18n="hero.cta">Unsere Eissorten entdecken</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+    
+    <!-- Dripping Effect -->
+    <div class="drip-divider">
+      <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 0H1440V60C1440 60 1380 80 1320 60C1260 40 1200 80 1140 100C1080 120 1020 80 960 60C900 40 840 80 780 100C720 120 660 80 600 60C540 40 480 80 420 100C360 120 300 80 240 60C180 40 120 80 60 100C0 120 0 60 0 60V0Z" fill="#FFFBF5"/>
+        <ellipse cx="1320" cy="80" rx="15" ry="25" fill="#FFFBF5"/>
+        <ellipse cx="960" cy="90" rx="12" ry="35" fill="#FFFBF5"/>
+        <ellipse cx="600" cy="85" rx="18" ry="40" fill="#FFFBF5"/>
+        <ellipse cx="240" cy="75" rx="14" ry="30" fill="#FFFBF5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image fade-in-up">
+          <img src="images/GELATOK EISCAFE _ Eisdiele _ Hadern _ Terofalstr. 80689 München_files/eisdiele.webp" alt="GELATOK EISCAFE Interior">
+        </div>
+        <div class="about-content fade-in-up">
+          <h2 data-i18n="about.title">Willkommen in unserem Eiscafé</h2>
+          <p data-i18n="about.text1">Im Herzen von Blumenau erwartet Sie GELATOK EISCAFE – Ihr Ort für handgemachtes italienisches Gelato, erfrischende Fruchtsorbets und hausgemachte Smoothies.</p>
+          <p data-i18n="about.text2">Mit Leidenschaft und den besten Zutaten kreieren wir täglich frische Eiskreationen, die Groß und Klein begeistern. Genießen Sie die warme Atmosphäre auf unserer sonnigen Terrasse in der Terofalstraße.</p>
+          
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-leaf"></i>
+              </div>
+              <h4 data-i18n="about.feature1">Frische Zutaten</h4>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h4 data-i18n="about.feature2">Mit Liebe gemacht</h4>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">
+                <i class="fas fa-seedling"></i>
+              </div>
+              <h4 data-i18n="about.feature3">Vegane Optionen</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flavors Section -->
+  <section class="menu" id="flavors">
+    <div class="drip-top">
+      <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0 0H1440V60C1440 60 1380 80 1320 60C1260 40 1200 80 1140 100C1080 120 1020 80 960 60C900 40 840 80 780 100C720 120 660 80 600 60C540 40 480 80 420 100C360 120 300 80 240 60C180 40 120 80 60 100C0 120 0 60 0 60V0Z" fill="#FFFFFF"/>
+        <ellipse cx="1140" cy="95" rx="12" ry="30" fill="#FFFFFF"/>
+        <ellipse cx="780" cy="100" rx="15" ry="38" fill="#FFFFFF"/>
+        <ellipse cx="420" cy="90" rx="10" ry="28" fill="#FFFFFF"/>
+        <ellipse cx="60" cy="85" rx="13" ry="32" fill="#FFFFFF"/>
+      </svg>
+    </div>
+    
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="menu.title">Unsere Eissorten</h2>
+        <div class="section-divider"></div>
+        <p class="subtitle" data-i18n="menu.subtitle">Cremiges Gelato & erfrischende Sorbets</p>
+      </div>
+      
+      <div class="menu-toggle-size">
+        <button class="size-btn active" data-size="normal" data-i18n="menu.normal">Normal</button>
+        <button class="size-btn" data-size="gross" data-i18n="menu.large">Groß</button>
+      </div>
+      
+      <div class="menu-grid">
+        <div class="menu-category">
+          <h3 data-i18n="menu.gelato">Gelato Klassiker</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.vanilla">Vanille</div>
+                <div class="menu-item-desc" data-i18n="menu.vanilla_desc">Cremiges Bourbon-Vanille</div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.50" data-price-gross="2.50">€1.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.chocolate">Schokolade</div>
+                <div class="menu-item-desc" data-i18n="menu.chocolate_desc">Belgische Edelschokolade</div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.50" data-price-gross="2.50">€1.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.strawberry">Erdbeere</div>
+                <div class="menu-item-desc" data-i18n="menu.strawberry_desc">Frische Sommererdbeeren</div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.50" data-price-gross="2.50">€1.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.pistachio">Pistazie</div>
+                <div class="menu-item-desc" data-i18n="menu.pistachio_desc">Sizilianische Pistazien</div>
+                <div class="menu-item-tags">
+                  <span class="tag premium">Premium</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.80" data-price-gross="2.80">€1.80</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.hazelnut">Haselnuss</div>
+                <div class="menu-item-desc" data-i18n="menu.hazelnut_desc">Piemontesische Haselnüsse</div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.60" data-price-gross="2.60">€1.60</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.stracciatella">Stracciatella</div>
+                <div class="menu-item-desc" data-i18n="menu.stracciatella_desc">Vanille mit Schokoladensplittern</div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.50" data-price-gross="2.50">€1.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.yogurt">Joghurt</div>
+                <div class="menu-item-desc" data-i18n="menu.yogurt_desc">Cremig-frisches Joghurteis</div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.50" data-price-gross="2.50">€1.50</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="menu-category">
+          <h3 data-i18n="menu.sorbets">Sorbets & Vegan</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.mango">Mango Sorbet</div>
+                <div class="menu-item-desc" data-i18n="menu.mango_desc">Tropische Alphonso-Mango</div>
+                <div class="menu-item-tags">
+                  <span class="tag vegan">Vegan</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.80" data-price-gross="2.80">€1.80</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.lemon">Zitronen Sorbet</div>
+                <div class="menu-item-desc" data-i18n="menu.lemon_desc">Erfrischende Amalfi-Zitronen</div>
+                <div class="menu-item-tags">
+                  <span class="tag vegan">Vegan</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.50" data-price-gross="2.50">€1.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.raspberry">Himbeer Sorbet</div>
+                <div class="menu-item-desc" data-i18n="menu.raspberry_desc">Intensive Waldhimbeeren</div>
+                <div class="menu-item-tags">
+                  <span class="tag vegan">Vegan</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.80" data-price-gross="2.80">€1.80</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.passion">Passionsfrucht</div>
+                <div class="menu-item-desc" data-i18n="menu.passion_desc">Exotisch-säuerlich</div>
+                <div class="menu-item-tags">
+                  <span class="tag vegan">Vegan</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.80" data-price-gross="2.80">€1.80</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.coconut">Kokos</div>
+                <div class="menu-item-desc" data-i18n="menu.coconut_desc">Cremige Kokosmilch</div>
+                <div class="menu-item-tags">
+                  <span class="tag vegan">Vegan</span>
+                  <span class="tag">Laktosefrei</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.60" data-price-gross="2.60">€1.60</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="menu.seasonal">Saisonsorte</div>
+                <div class="menu-item-desc" data-i18n="menu.seasonal_desc">Fragen Sie nach unserer aktuellen Kreation!</div>
+                <div class="menu-item-tags">
+                  <span class="tag premium">Neu</span>
+                </div>
+              </div>
+              <span class="menu-item-price" data-price-normal="1.80" data-price-gross="2.80">€1.80</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sundaes & Beverages Section -->
+  <section class="about" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="sundae.title">Eisbecher & Getränke</h2>
+        <div class="section-divider"></div>
+        <p class="subtitle" data-i18n="sundae.subtitle">Signature Kreationen & erfrischende Drinks</p>
+      </div>
+      
+      <div class="menu-grid" style="background: var(--color-dark); color: var(--color-white); padding: 2rem; border-radius: 1rem;">
+        <div class="menu-category">
+          <h3 style="color: var(--color-primary);" data-i18n="sundae.sundaes">Eisbecher Spezialitäten</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.spaghetti">Spaghetti Eis</div>
+                <div class="menu-item-desc" data-i18n="sundae.spaghetti_desc">Der deutsche Klassiker</div>
+              </div>
+              <span class="menu-item-price">€5.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.banana">Bananensplit</div>
+                <div class="menu-item-desc" data-i18n="sundae.banana_desc">Mit frischen Bananen & Sahne</div>
+              </div>
+              <span class="menu-item-price">€6.00</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.fruit">Früchtebecher</div>
+                <div class="menu-item-desc" data-i18n="sundae.fruit_desc">Saisonale Früchte & Sorbet</div>
+              </div>
+              <span class="menu-item-price">€5.00</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.amarena">Amarena Becher</div>
+                <div class="menu-item-desc" data-i18n="sundae.amarena_desc">Vanille mit Amarena-Kirschen</div>
+              </div>
+              <span class="menu-item-price">€5.50</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="menu-category">
+          <h3 style="color: var(--color-secondary);" data-i18n="sundae.drinks">Säfte & Smoothies</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.orange">Frisch gepresster Orangensaft</div>
+                <div class="menu-item-desc" data-i18n="sundae.orange_desc">100% frische Orangen</div>
+              </div>
+              <span class="menu-item-price">€3.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.berry">Mixed Berry Smoothie</div>
+                <div class="menu-item-desc" data-i18n="sundae.berry_desc">Erdbeere, Himbeere, Blaubeere</div>
+              </div>
+              <span class="menu-item-price">€4.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.protein">Protein Smoothie</div>
+                <div class="menu-item-desc" data-i18n="sundae.protein_desc">Banane, Erdnuss, Hafer</div>
+              </div>
+              <span class="menu-item-price">€4.50</span>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name" data-i18n="sundae.mango_lassi">Mango Lassi</div>
+                <div class="menu-item-desc" data-i18n="sundae.mango_lassi_desc">Cremig-exotisch</div>
+              </div>
+              <span class="menu-item-price">€4.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="gallery.title">Galerie</h2>
+        <div class="section-divider"></div>
+        <p class="subtitle" data-i18n="gallery.subtitle">Einblicke in unser Eiscafé</p>
+      </div>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in-up" data-index="0">
+          <img src="images/1.png" alt="Gelato Display">
+          <div class="gallery-overlay">
+            <h4 data-i18n="gallery.item1">Unsere Eistheke</h4>
+            <p data-i18n="gallery.item1_desc">Täglich frische Kreationen</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in-up" data-index="1">
+          <img src="images/2.png" alt="Fresh Gelato">
+          <div class="gallery-overlay">
+            <h4 data-i18n="gallery.item2">Cremiges Gelato</h4>
+            <p data-i18n="gallery.item2_desc">Handgemacht mit Liebe</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in-up" data-index="2">
+          <img src="images/3.png" alt="Ice Cream Cone">
+          <div class="gallery-overlay">
+            <h4 data-i18n="gallery.item3">Perfekte Kugeln</h4>
+            <p data-i18n="gallery.item3_desc">In knusprigen Waffeln</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in-up" data-index="3">
+          <img src="images/4.jpg" alt="Sundae">
+          <div class="gallery-overlay">
+            <h4 data-i18n="gallery.item4">Eisbecher</h4>
+            <p data-i18n="gallery.item4_desc">Kunstvoll angerichtet</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in-up" data-index="4">
+          <img src="images/5.jpg" alt="Fresh Fruits">
+          <div class="gallery-overlay">
+            <h4 data-i18n="gallery.item5">Frische Früchte</h4>
+            <p data-i18n="gallery.item5_desc">Für unsere Sorbets</p>
+          </div>
+        </div>
+        <div class="gallery-item fade-in-up" data-index="5">
+          <img src="images/6.jpg" alt="Café Atmosphere">
+          <div class="gallery-overlay">
+            <h4 data-i18n="gallery.item6">Gemütliche Atmosphäre</h4>
+            <p data-i18n="gallery.item6_desc">Im Herzen von Blumenau</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <h2 data-i18n="reviews.title">Was unsere Gäste sagen</h2>
+        <div class="section-divider" style="background: white;"></div>
+      </div>
+      
+      <div class="reviews-slider">
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="review-author">
+              <h4>Maria S.</h4>
+              <span>München</span>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text" data-i18n="reviews.review1">"Das beste Eis in Blumenau! Die Pistazie schmeckt wie in Italien. Die Terrasse ist perfekt für sonnige Nachmittage."</p>
+        </div>
+        
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="review-author">
+              <h4>Thomas K.</h4>
+              <span>Hadern</span>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text" data-i18n="reviews.review2">"Endlich ein Eiscafé mit veganen Optionen! Die Mango-Sorbet ist unglaublich. Sehr freundliches Personal."</p>
+        </div>
+        
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="review-author">
+              <h4>Anna L.</h4>
+              <span>Laim</span>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="review-text" data-i18n="reviews.review3">"Die Smoothies sind super frisch! Wir kommen jeden Samstag mit den Kindern. Angenehme Atmosphäre."</p>
+        </div>
+        
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar">
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="review-author">
+              <h4>Michael B.</h4>
+              <span>Pasing</span>
+            </div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text" data-i18n="reviews.review4">"Das Spaghetti-Eis ist der Hammer! Genauso wie früher. Faire Preise und schneller Service."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-ice-cream"></i>
+            </div>
+            <span class="logo-text">GELAT<span>OK</span></span>
+          </a>
+          <p data-i18n="footer.tagline">Ihr Eiscafé im Herzen von Blumenau. Handgemachtes Gelato, frische Säfte und herzliche Gastfreundschaft seit 2020.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-link" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/4989123456789" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.quick_links">Schnellzugriff</h4>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav.home">Startseite</a></li>
+            <li><a href="#flavors" data-i18n="nav.flavors">Eissorten</a></li>
+            <li><a href="#menu" data-i18n="nav.menu">Eisbecher</a></li>
+            <li><a href="#gallery" data-i18n="nav.gallery">Galerie</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.hours">Öffnungszeiten</h4>
+          <ul class="footer-links">
+            <li data-i18n="footer.weekdays">Mo - So: 09:00 - 21:00</li>
+            <li data-i18n="footer.holidays">Feiertage: 10:00 - 20:00</li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4 data-i18n="footer.contact">Kontakt</h4>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <p>Terofalstr. 8</p>
+              <p>80689 München</p>
+              <p>(Blumenau)</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+4989123456789">089 123 456 789</a>
+          </div>
+          <a href="https://www.google.com/maps/dir//Terofalstr.+8,+80689+München" target="_blank" rel="noopener" class="map-btn">
+            <i class="fas fa-directions"></i>
+            <span data-i18n="footer.directions">Route planen</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 GELATOK EISCAFE. <span data-i18n="footer.rights">Alle Rechte vorbehalten.</span></p>
+        <div class="footer-legal">
+          <a href="impressum.html" data-i18n="footer.impressum">Impressum</a>
+          <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/4989123456789?text=Hallo!%20Ich%20möchte%20gerne%20Eis%20vorbestellen." target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp Pre-Order">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip" data-i18n="whatsapp.tooltip">Eis vorbestellen</span>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <span class="lightbox-close" id="lightboxClose">&times;</span>
+      <span class="lightbox-nav prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></span>
+      <img src="" alt="Gallery Image" id="lightboxImage">
+      <span class="lightbox-nav next" id="lightboxNext"><i class="fas fa-chevron-right"></i></span>
+    </div>
+  </div>
+
+  <!-- Cookie Consent -->
+  <div class="cookie-consent" id="cookieConsent">
+    <div class="cookie-content">
+      <p data-i18n="cookie.text">Wir verwenden Cookies, um Ihnen das beste Erlebnis auf unserer Website zu bieten. <a href="datenschutz.html" data-i18n="cookie.more">Mehr erfahren</a></p>
+      <div class="cookie-buttons">
+        <button class="cookie-btn accept" id="cookieAccept" data-i18n="cookie.accept">Akzeptieren</button>
+        <button class="cookie-btn decline" id="cookieDecline" data-i18n="cookie.decline">Ablehnen</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
